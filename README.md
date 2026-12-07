@@ -1,6 +1,8 @@
-# oss-project-website
+<p align="center"><img src=".github/brand/logo-icon.png" width="120" alt="oss-project-website logo"></p>
 
-**Help your AI assistant build a great website for your open-source project.**
+<h1 align="center">oss-project-website</h1>
+
+<p align="center"><strong>Help your AI assistant build a great website for your open-source project.</strong></p>
 
 This is a *skill*: a set of instructions an AI assistant like Claude can follow. Install it, then just ask:
 
