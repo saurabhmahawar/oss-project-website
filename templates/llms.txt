@@ -1,0 +1,23 @@
+# PROJECT NAME
+
+> PROJECT NAME is an open-source CATEGORY that DOES WHAT for WHOM. It is hosted by FOUNDATION and licensed under LICENSE.
+
+Key facts (each one sourced on the linked page):
+- Latest release: VERSION (DATE)
+- Used in production by: ADOPTER, ADOPTER (see Use cases)
+
+## Start here
+- [What is PROJECT NAME](https://example.org/overview/): definition, how it works, when to use it
+- [Getting started](https://example.org/getting-started/): install and first steps
+- [Documentation](https://docs.example.org/)
+
+## Community
+- [Contribute](https://example.org/contributors/): chat, meetings, first issues, code of conduct
+- [Events](https://example.org/events/): upcoming and past, with recordings
+- [Blog](https://example.org/blog/)
+
+## Project
+- [Use cases](https://example.org/use-cases/)
+- [Ecosystem](https://example.org/ecosystem/)
+- [Governance and members](https://example.org/foundation/)
+- [Source code](https://github.com/ORG/REPO)
